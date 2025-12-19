@@ -1,5 +1,5 @@
 data "google_project" "project" {}
-
+#test
 locals {
   # for explanation of this key structure see warning here https://registry.terraform.io/providers/hashicorp/google/latest/docs/resources/google_project_iam#argument-reference
   # flatten([]) is to work around terraform v0.12.x bug https://github.com/hashicorp/terraform/issues/22404
